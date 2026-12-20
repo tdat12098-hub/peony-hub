@@ -19,7 +19,7 @@ export default function Login() {
       password: String(f.get('password')),
     });
     if (error) {
-      setErr('Sai ID hoặc mật khẩu.');
+      setErr(error.message);
       setBusy(false);
       return;
     }
