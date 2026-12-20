@@ -4,7 +4,7 @@ import './globals.css';
 
 const display = Fraunces({ subsets: ['latin', 'vietnamese'], variable: '--font-display' });
 const body = Nunito({ subsets: ['latin', 'vietnamese'], variable: '--font-body' });
-const hand = Caveat({ subsets: ['latin', 'vietnamese'], variable: '--font-hand' });
+const hand = Caveat({ subsets: ['latin', 'latin-ext'], variable: '--font-hand' });
 
 export const metadata: Metadata = {
   title: 'Peony Study Hub',
